@@ -14,7 +14,7 @@ timezone:
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Ivy Talam 
+title: Ivy J Talam 
 
 tagline: Cybersecurity Projects
 
@@ -25,7 +25,7 @@ description: Showcasing my Cybersecurity Projects
 url: "https://ivy-talam.github.io/"
 
 github:
-  username: github_username # change to your GitHub username
+  username: Ivy-Talam # change to your GitHub username
 
 twitter:
   username: twitter_username # change to your Twitter username
@@ -33,16 +33,16 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
-  email: example@domain.com # change to your email address
+  name: Ivy J Talam # change to your full name
+  email: talamivy@gmail.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
     - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    - https://github.com/Ivy-Talam # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    # - https://www.linkedin.com/in/ivy-talam-786163240
 
 # Site Verification Settings
 webmaster_verifications:
