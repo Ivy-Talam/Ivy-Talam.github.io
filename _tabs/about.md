@@ -14,4 +14,4 @@ I’m particularly interested in **SOC and Blue Team operations, security analys
 
 I’m still building my industry experience, so I’m intentional about getting hands-on wherever I can — through practical labs, workshops, projects, research, and continuous learning.
 
-This portfolio is a place to document that journey: what I’m learning, what I’m building, and the problems I’m working to understand.
+This portfolio is a place to document that journey: what I’m learning, what I’m building, and the problems I’m working to understand. 
